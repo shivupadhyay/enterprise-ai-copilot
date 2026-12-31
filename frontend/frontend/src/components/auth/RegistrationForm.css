@@ -1,0 +1,79 @@
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.register-form label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #dce5f5;
+}
+
+.register-form input {
+  width: 100%;
+  padding: 15px 16px;
+  margin-bottom: 10px;
+  background: #111b2e;
+  border: 1px solid #2b3a55;
+  border-radius: 10px;
+  color: #ffffff;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.register-form input::placeholder {
+  color: #74839c;
+}
+
+.register-form input:focus {
+  border-color: #32d6e5;
+  box-shadow: 0 0 0 3px rgba(50, 214, 229, 0.12);
+}
+
+.register-form button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 12px;
+  background: linear-gradient(110deg, #35d9e7, #818cf8);
+  border: none;
+  border-radius: 10px;
+  color: #091222;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s, filter 0.2s;
+}
+
+.register-form button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  filter: brightness(1.08);
+}
+
+.register-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.register-form .success,
+.register-form .error {
+  padding: 13px;
+  border-radius: 9px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.register-form .success {
+  color: #70ecc1;
+  background: rgba(46, 204, 143, 0.1);
+  border: 1px solid rgba(46, 204, 143, 0.25);
+}
+
+.register-form .error {
+  color: #ff93a5;
+  background: rgba(255, 92, 110, 0.1);
+  border: 1px solid rgba(255, 92, 110, 0.25);
+}

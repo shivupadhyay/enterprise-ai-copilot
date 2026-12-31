@@ -1,0 +1,216 @@
+
+/* ===== DASHBOARD LAYOUT ===== */
+
+.dashboard-layout {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+  background: #080d1b;
+  color: #f8fafc;
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+/* ===== SIDEBAR ===== */
+
+.dashboard-sidebar {
+  width: 260px;
+  min-height: 100vh;
+  box-sizing: border-box;
+  flex-shrink: 0;
+
+  background: #111c2e;
+  border-right: 1px solid #263348;
+
+  padding: 30px 20px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+
+/* ===== SIDEBAR LOGO ===== */
+
+.dashboard-sidebar h2 {
+  margin: 0;
+  padding: 5px 10px;
+
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #39dce7;
+}
+
+/* ===== SIDEBAR NAVIGATION ===== */
+
+.dashboard-sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.dashboard-sidebar nav a,
+.dashboard-sidebar nav span {
+  display: block;
+  padding: 13px 15px;
+
+  color: #b5c2d5;
+  text-decoration: none;
+
+  font-size: 15px;
+  font-weight: 500;
+
+  border-radius: 10px;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+/* Hover effect */
+
+.dashboard-sidebar nav a:hover {
+  background: #1c2b43;
+  color: #39dce7;
+}
+
+/* Active navigation */
+
+.dashboard-sidebar nav a.active {
+  background: #173b4a;
+  color: #39dce7;
+  font-weight: 700;
+}
+
+/* Sidebar placeholder items */
+
+.dashboard-sidebar nav span {
+  opacity: 0.65;
+  cursor: default;
+}
+
+/* ===== LOGOUT BUTTON ===== */
+
+.dashboard-sidebar button {
+  margin-top: auto;
+  width: 100%;
+
+  padding: 13px 20px;
+
+  background: linear-gradient(110deg, #35d9e7, #818cf8);
+  color: #08111c;
+
+  border: none;
+  border-radius: 10px;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  cursor: pointer;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.dashboard-sidebar button:hover {
+  filter: brightness(1.1);
+  transform: translateY(-2px);
+}
+
+/* ===== MAIN CONTENT ===== */
+
+.dashboard-main {
+  flex: 1;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 40px;
+}
+
+.dashboard-main h1 {
+  margin: 0 0 15px;
+  font-size: 28px;
+  font-weight: 700;
+  color: #f8fafc;
+}
+
+/* ===== WELCOME CARD ===== */
+
+.welcome-card {
+  max-width: 700px;
+  margin-top: 35px;
+  padding: 32px;
+
+  background: #131e31;
+  border: 1px solid #273650;
+  border-radius: 18px;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.welcome-card h2 {
+  margin: 0 0 20px;
+  color: #39dce7;
+  font-size: 24px;
+}
+
+.welcome-card p {
+  margin: 12px 0;
+  color: #b5c2d5;
+  font-size: 15px;
+}
+
+/* ===== LOADING STATE ===== */
+
+.dashboard-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 100vh;
+
+  background: #080d1b;
+  color: #f8fafc;
+
+  font-size: 18px;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+@media (max-width: 768px) {
+  .dashboard-layout {
+    flex-direction: column;
+  }
+
+  .dashboard-sidebar {
+    width: 100%;
+    min-height: auto;
+    padding: 20px;
+    gap: 20px;
+    border-right: none;
+    border-bottom: 1px solid #263348;
+  }
+
+  .dashboard-sidebar nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+
+  .dashboard-sidebar nav a,
+  .dashboard-sidebar nav span {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+
+  .dashboard-sidebar button {
+    margin-top: 0;
+    max-width: 150px;
+  }
+
+  .dashboard-main {
+    padding: 24px;
+  }
+
+  .dashboard-main h1 {
+    font-size: 23px;
+  }
+
+  .welcome-card {
+    padding: 22px;
+    margin-top: 24px;
+  }
+}

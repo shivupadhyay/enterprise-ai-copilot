@@ -1,0 +1,149 @@
+
+.auth-page {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 10% 20%, rgba(19, 217, 232, 0.1), transparent 35%),
+    radial-gradient(circle at 95% 85%, rgba(115, 92, 255, 0.12), transparent 35%),
+    #070b17;
+  color: #f5f7ff;
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+.auth-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 100vh;
+  max-width: 1600px;
+  margin: auto;
+}
+
+/* Left branding panel */
+
+.hero-panel {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 70px 9%;
+  border-right: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  margin-bottom: 110px;
+}
+
+.brand-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 13px;
+  background: linear-gradient(135deg, #31dce8, #818cf8);
+  color: #07121f;
+  font-size: 28px;
+}
+
+.hero-content h1 {
+  font-size: clamp(44px, 5vw, 72px);
+  line-height: 1.12;
+  letter-spacing: -2.5px;
+  margin-bottom: 25px;
+}
+
+.hero-content h1 span {
+  background: linear-gradient(90deg, #38e0e8, #9994ff);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.hero-content p {
+  max-width: 450px;
+  font-size: 16px;
+  line-height: 1.9;
+  color: #95a5bd;
+}
+
+/* Right form panel */
+
+.form-panel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 460px;
+  padding: 42px;
+  border-radius: 22px;
+  background: rgba(18, 27, 45, 0.85);
+  border: 1px solid rgba(150, 175, 220, 0.15);
+  box-shadow: 0 25px 90px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(20px);
+}
+
+.auth-card h2 {
+  font-size: 29px;
+  font-weight: 750;
+  letter-spacing: -0.8px;
+  margin: 0 0 12px;
+}
+
+.card-subtitle {
+  color: #95a5bd;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* Responsive design */
+
+@media (max-width: 900px) {
+  .auth-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-panel {
+    padding: 35px 28px;
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  }
+
+  .brand {
+    margin-bottom: 35px;
+  }
+
+  .hero-content h1 {
+    font-size: 42px;
+  }
+
+  .form-panel {
+    padding: 40px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 26px 22px;
+    border-radius: 16px;
+  }
+
+  .hero-content h1 {
+    font-size: 36px;
+  }
+
+  .hero-content p {
+    font-size: 14px;
+  }
+
+  .auth-card h2 {
+    font-size: 25px;
+  }
+}
